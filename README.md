@@ -101,4 +101,4 @@ MIT License, see `LICENSE`.
 
 ## Citation and contact
 
-If you use this code, please cite the paper above and the Zenodo archive of this code. Contact: Dimitris Bobos, dbobos@med.uoa.gr
+If you use this code, please cite the paper above and the Zenodo archive of this code. https://doi.org/10.5281/zenodo.25418184 Contact: Dimitris Bobos, dbobos@med.uoa.gr
