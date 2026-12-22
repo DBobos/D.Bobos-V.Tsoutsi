@@ -1,0 +1,11 @@
+# Tested set (Python 3.11). Do not upgrade pandas past 1.5.x:
+# the scripts use pandas-1 calls (DataFrame.append, tuple column selection after groupby).
+pandas==1.5.3
+numpy==1.26.4
+scipy==1.11.4
+scikit-learn==1.4.2
+imbalanced-learn==0.12.3
+xgboost==1.7.6
+joblib==1.4.2
+openpyxl==3.1.5
+scikit-bio==0.6.2
